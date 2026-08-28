@@ -129,7 +129,7 @@ def main():
             re = st.number_input("Or type Re exactly", min_value=1, value=int(re), step=100)
         with c2:
             inv_e = st.select_slider(
-                "Relative roughness (1/e)",
+                "Inverse roughness (1/e)",
                 options=[15.0, 30.6, 60.0, 126.0, 252.0, 507.0],
                 value=126.0,
                 format_func=lambda v: ROUGHNESS_LABELS[v],
